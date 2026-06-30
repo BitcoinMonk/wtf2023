@@ -1161,6 +1161,10 @@ a:hover {
   padding-top: clamp(1.35rem, 3vw, 2.5rem) !important;
 }
 
+.source-page-resources > .source-masthead + section {
+  padding-top: 0 !important;
+}
+
 .source-masthead-title {
   align-self: start;
   border-left: 0;
@@ -3643,6 +3647,10 @@ a:hover {
 .source-page-resources .source-library {
   border: 1px solid var(--border);
   background: color-mix(in srgb, var(--surface) 68%, transparent);
+}
+
+.source-page-resources .source-body-grid {
+  row-gap: 0;
 }
 
 .source-page-resources .source-library-header {
