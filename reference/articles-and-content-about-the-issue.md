@@ -62,8 +62,6 @@ Acknowledgements and contact info
 - MrGnome for the rigorous review
 - @[leo_haf](https://x.com/leo_haf) for his direct contributions to this page
 - @[GregTonoski](https://twitter.com/GregTonoski) for his many contributions to this page
-- [@Conza](https://x.com/Conza) for his contributions to this page
-- [@PirateBiscuit](https://x.com/PirateBiscuit) for his contributions to this page
 
 ## Media
 
