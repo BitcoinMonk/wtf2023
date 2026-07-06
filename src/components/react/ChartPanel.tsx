@@ -246,7 +246,7 @@ export default function ChartPanel({
         ))}
       </div>
 
-      <figure className="mt-5 min-w-0 overflow-x-auto overscroll-x-contain pb-2">
+      <figure className="mt-5 min-w-0 overflow-x-auto overflow-y-clip overscroll-x-contain pb-2 sm:overflow-x-clip">
         <div
           aria-label={`${title}: ${subtitle}`}
           className={
