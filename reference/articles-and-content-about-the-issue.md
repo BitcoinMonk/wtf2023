@@ -11,7 +11,7 @@ Current blockspace and spam data
 UTXO and dust analysis
 
 - [Mempool Research UTXO Set Report](https://research.mempool.space/utxo-set-report/)
-- [Statoshi UTXO dashboard](https://statoshi.info:3000/d/000000009/unspent-transaction-output-set)
+- [Statoshi UTXO dashboard](https://statoshi.info/d/000000009/unspent-transaction-output-set)
 
 Block size and chain growth
 

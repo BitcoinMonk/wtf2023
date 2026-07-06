@@ -63,7 +63,7 @@
       "value": "4.7 GB -> 10.6 GB",
       "detail": "Jan 2023 to May 2026 Statoshi snapshot",
       "source": "Statoshi UTXO set dashboard",
-      "sourceUrl": "https://statoshi.info:3000/d/000000009/unspent-transaction-output-set",
+      "sourceUrl": "https://statoshi.info/d/000000009/unspent-transaction-output-set",
       "publicationDate": null,
       "measuredAt": null,
       "rangeStart": "2023-01-01",

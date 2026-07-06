@@ -141,13 +141,11 @@ async function fetchUtxoSet(): Promise<Snapshot> {
   ];
 
   for (const [column, target] of targets) {
-    const url = `https://statoshi.info:3000/api/datasources/proxy/uid/000000001/render?target=aliasByMetric(${target})&from=1672531200&until=now&format=json`;
+    const url = `https://statoshi.info/api/datasources/proxy/uid/000000001/render?target=aliasByMetric(${target})&from=1672531200&until=now&format=json`;
     try {
       const series = await fetchJson<
         Array<{ datapoints: Array<[number | null, number]> }>
-      >(url, {
-        insecureTls: true,
-      });
+      >(url);
       for (const [value, timestamp] of sampleRows(
         series[0]?.datapoints ?? [],
         180,
@@ -174,7 +172,7 @@ async function fetchUtxoSet(): Promise<Snapshot> {
   return {
     source: "Statoshi UTXO set dashboard",
     sourceUrl:
-      "https://statoshi.info:3000/d/000000009/unspent-transaction-output-set",
+      "https://statoshi.info/d/000000009/unspent-transaction-output-set",
     fetchedAt,
     range: "2023-01-01 to latest available",
     columns: ["date", "dbSizeGb", "txOutputsMillions"],
@@ -372,13 +370,9 @@ async function writeSnapshot(file: string, snapshot: Snapshot) {
 
 async function fetchJson<T>(
   url: string,
-  options: { headers?: Record<string, string>; insecureTls?: boolean } = {},
+  options: { headers?: Record<string, string> } = {},
 ): Promise<T> {
-  const init: RequestInit = { headers: options.headers };
-  if (options.insecureTls) {
-    process.env.NODE_TLS_REJECT_UNAUTHORIZED = "0";
-  }
-  const response = await fetch(url, init);
+  const response = await fetch(url, { headers: options.headers });
   if (!response.ok)
     throw new Error(`${response.status} ${response.statusText}`);
   return (await response.json()) as T;

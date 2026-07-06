@@ -1,6 +1,6 @@
 {
   "source": "Statoshi UTXO set dashboard",
-  "sourceUrl": "https://statoshi.info:3000/d/000000009/unspent-transaction-output-set",
+  "sourceUrl": "https://statoshi.info/d/000000009/unspent-transaction-output-set",
   "fetchedAt": "2026-05-11T18:51:06.691Z",
   "range": "2023-01-01 to latest available",
   "columns": ["date", "dbSizeGb", "txOutputsMillions"],

@@ -37,7 +37,7 @@ Fees paid by non-monetary VS monetary use on the timechain since January 2023
 
 Size of UTXO since January 2023
 
-*The size of the UTXO set, number of unspent UTXO outputs, has seen a drastic increase since the beginning of the 2023 spam wave. This is partially due to Inscriptions/BRC-20 but mainly due to spam that relies on bare-multisig data to store data on the timechain.* [*UTXO set size*](https://statoshi.info:3000/d/000000009/unspent-transaction-output-set?orgId=1&from=2023-01-01T00:00:00.000Z&to=now&refresh=10m&viewPanel=panel-8)
+*The size of the UTXO set, number of unspent UTXO outputs, has seen a drastic increase since the beginning of the 2023 spam wave. This is partially due to Inscriptions/BRC-20 but mainly due to spam that relies on bare-multisig data to store data on the timechain.* [*UTXO set size*](https://statoshi.info/d/000000009/unspent-transaction-output-set?orgId=1&from=2023-01-01T00:00:00.000Z&to=now&refresh=10m&viewPanel=panel-8)
 
 Examples of spam in Bitcoin
 
