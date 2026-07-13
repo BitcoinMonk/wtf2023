@@ -143,9 +143,10 @@ async function fetchUtxoSet(): Promise<Snapshot> {
   for (const [column, target] of targets) {
     const url = `https://statoshi.info/api/datasources/proxy/uid/000000001/render?target=aliasByMetric(${target})&from=1672531200&until=now&format=json`;
     try {
-      const series = await fetchJson<
-        Array<{ datapoints: Array<[number | null, number]> }>
-      >(url);
+      const series =
+        await fetchJson<Array<{ datapoints: Array<[number | null, number]> }>>(
+          url,
+        );
       for (const [value, timestamp] of sampleRows(
         series[0]?.datapoints ?? [],
         180,
